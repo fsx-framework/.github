@@ -1,4 +1,4 @@
-$$\Huge \textbf{\textsf{FS}}\textcolor{#CB0219}{\textbf{\textsf{X}}}\ \textbf{\textsf{Framework}}$$
+<p align="center"><img src="https://raw.githubusercontent.com/fsx-framework/fsx-core/main/assets/brand/fsx-logo.png" width="640" alt="FSX Framework"></p>
 
 <div align="center">
 
