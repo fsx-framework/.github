@@ -4,12 +4,12 @@
 
 Foundation Systems eXtended — a Rust-powered framework for FiveM.
 
-[![Built with Rust](https://img.shields.io/badge/Built_with-Rust-CB0219?style=for-the-badge&logo=rust&logoColor=white&labelColor=000000)](https://github.com/fsx-framework)
-[![Platform FiveM](https://img.shields.io/badge/Platform-FiveM-CB0219?style=for-the-badge&labelColor=000000)](https://github.com/fsx-framework)
-[![License GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-CB0219?style=for-the-badge&labelColor=000000)](https://github.com/fsx-framework/fsx-core)
-[![Release 1.0.1](https://img.shields.io/badge/Release-1.0.1-CB0219?style=for-the-badge&labelColor=000000)](https://github.com/fsx-framework/fsx-core/releases/tag/v1.0.1)
-[![Stars](https://img.shields.io/github/stars/fsx-framework?style=for-the-badge&logo=github&logoColor=white&labelColor=000000&color=CB0219&label=Stars)](https://github.com/orgs/fsx-framework/repositories)
-[![Discord](https://img.shields.io/badge/Discord-Join-CB0219?style=for-the-badge&logo=discord&logoColor=white&labelColor=000000)](https://discord.gg/6qzN7UUNaG)
+<a href="https://github.com/fsx-framework"><img src="https://img.shields.io/badge/Built_with-Rust-CB0219?style=for-the-badge&logo=rust&logoColor=white&labelColor=000000" height="25" alt="Built with Rust"></a>
+<a href="https://github.com/fsx-framework"><img src="https://img.shields.io/badge/Platform-FiveM-CB0219?style=for-the-badge&labelColor=000000" height="25" alt="Platform FiveM"></a>
+<a href="https://github.com/fsx-framework/fsx-core"><img src="https://img.shields.io/badge/License-GPL--3.0-CB0219?style=for-the-badge&labelColor=000000" height="25" alt="License GPL-3.0"></a>
+<a href="https://github.com/fsx-framework/fsx-core/releases/tag/v1.0.1"><img src="https://img.shields.io/badge/Release-1.0.1-CB0219?style=for-the-badge&labelColor=000000" height="25" alt="Release 1.0.1"></a>
+<a href="https://github.com/orgs/fsx-framework/repositories"><img src="https://img.shields.io/github/stars/fsx-framework?style=for-the-badge&logo=github&logoColor=white&labelColor=000000&color=CB0219&label=Stars" height="25" alt="Stars"></a>
+<a href="https://discord.gg/6qzN7UUNaG"><img src="https://img.shields.io/badge/Discord-Join-CB0219?style=for-the-badge&logo=discord&logoColor=white&labelColor=000000" height="25" alt="Discord"></a>
 
 </div>
 
