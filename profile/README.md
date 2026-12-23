@@ -8,19 +8,16 @@ Foundation Systems eXtended — a Rust-powered framework for FiveM.
 [![Platform FiveM](https://img.shields.io/badge/Platform-FiveM-CB0219?style=for-the-badge&labelColor=000000)](https://github.com/fsx-framework)
 [![License GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-CB0219?style=for-the-badge&labelColor=000000)](https://github.com/fsx-framework/fsx-core)
 [![Release 1.0.1](https://img.shields.io/badge/Release-1.0.1-CB0219?style=for-the-badge&labelColor=000000)](https://github.com/fsx-framework/fsx-core/releases/tag/v1.0.1)
+[![Stars](https://img.shields.io/github/stars/fsx-framework?style=for-the-badge&logo=github&logoColor=white&labelColor=000000&color=CB0219&label=Stars)](https://github.com/orgs/fsx-framework/repositories)
 [![Discord](https://img.shields.io/badge/Discord-Join-CB0219?style=for-the-badge&logo=discord&logoColor=white&labelColor=000000)](https://discord.gg/6qzN7UUNaG)
-
-***Engineered for performance. Built for simplicity.***
 
 </div>
 
 ---
 
-⚡ &nbsp;**Fast** — a supervised Rust core runs beside the game loop, keeping heavy work off the main thread.
+FSX rethinks how FiveM roleplay servers are built by separating gameplay execution from authoritative state management. A dedicated Rust service handles persistent state and transactions, while Lua remains the interface for resource development.
 
-🧩 &nbsp;**Modular** — a small, strict core with composable resources. Take the foundation, build your server on top.
-
-🛡️ &nbsp;**Reliable** — durable state, authenticated boundaries, and clean failure handling you can reason about.
+The ecosystem is designed around transactional integrity, resource isolation, predictable behaviour and reusable components — providing a foundation that server owners and developers can build upon without unnecessary complexity.
 
 ---
 
