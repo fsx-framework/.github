@@ -25,6 +25,6 @@ The ecosystem is designed around transactional integrity, resource isolation, pr
 
 🚀 &nbsp;**[FSX Core 1.1.2](https://github.com/fsx-framework/fsx-core/releases/tag/v1.1.2) is out.** ⭐ Star a repo to follow along.
 
-**[Repositories](https://github.com/fsx-framework)** &nbsp;·&nbsp; **[Core](https://github.com/fsx-framework/fsx-core)** &nbsp;·&nbsp; **[Discord](https://discord.gg/6qzN7UUNaG)** &nbsp;·&nbsp; **[Docs](https://github.com/fsx-framework/fsx-core/tree/main/docs)**
+**[Repositories](https://github.com/fsx-framework)** &nbsp;·&nbsp; **[Core](https://github.com/fsx-framework/fsx-core)** &nbsp;·&nbsp; **[Starter](https://github.com/fsx-framework/fsx-starter)** &nbsp;·&nbsp; **[Discord](https://discord.gg/6qzN7UUNaG)** &nbsp;·&nbsp; **[Docs](https://github.com/fsx-framework/fsx-core/tree/main/docs)**
 
 </div>
